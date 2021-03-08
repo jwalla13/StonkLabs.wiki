@@ -10,3 +10,5 @@ Last updated: Feb 3rd, 2021
 Class Diagram:
 
 Last updated: March 6th, 2021
+
+![](https://github.com/jwalla13/StonkLabs/blob/master/Screen%20Shot%202021-03-07%20at%206.41.37%20PM.png)
